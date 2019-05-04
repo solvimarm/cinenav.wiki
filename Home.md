@@ -7,15 +7,11 @@ As you keep using the application your choices are learned and the application c
 
 # The team
 
-Arun Mathew
-
-Chris Walsh
-
-James Crotty
-
-Youngkwang
-
-Solvi Magnusson
+- Arun Mathew
+- Chris Walsh
+- James Crotty
+- Youngkwang
+- Solvi Magnusson
 
 
 
