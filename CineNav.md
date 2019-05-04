@@ -32,5 +32,7 @@ The MVP we have delivered is a product that given a universe of films, that will
 
 # Architecture
 
+![Architecture of the application](https://github.com/solvimarm/cinenav/blob/master/assets/architecture.png)
+
 
 
