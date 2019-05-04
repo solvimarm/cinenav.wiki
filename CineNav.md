@@ -30,3 +30,7 @@ The MVP we have delivered is a product that given a universe of films, that will
 - As a user I want to press a button to say if I have not seen a movie so that I can potentially have that as an option if it is recommended
 - As a user if I get a movie recommendation of a movie i have seen (this would be a movie I have not rated) I would like to be able to rate that movie.
 
+# Architecture
+
+
+
