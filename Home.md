@@ -5,3 +5,17 @@ That is where CineNav comes in, CineNav is an application which is designed to u
 As you keep using the application your choices are learned and the application can get a better feel of whether or not you liked the suggestion. CineNav the right way to choose a movie.
 
 
+# The team
+
+Arun Mathew
+
+Chris Walsh
+
+James Crotty
+
+Youngkwang
+
+Solvi Magnusson
+
+
+
