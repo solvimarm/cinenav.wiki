@@ -1,3 +1,7 @@
+# Click this link to go to our wiki page
+
+[CineNav WikiPage](https://solvimarm.github.io/agency-jekyll-theme/)
+
 # About CineNav
 
 Have you ever had a time when you could not figure out what movie to watch?  
