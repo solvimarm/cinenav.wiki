@@ -9,9 +9,10 @@ As you keep using the application your choices are learned and the application c
 
 CineNav the right way to choose a movie.
 
-## Deliverable 4
+## Deliverables
+* [Deliverable 4 Video](https://drive.google.com/open?id=1uVa1ieVUN-mAffaKtjDocUJnXHqKFm0Q)
 
-[Deliverable 4 Video](https://drive.google.com/open?id=1uVa1ieVUN-mAffaKtjDocUJnXHqKFm0Q)
+
 
 ## Our Team
 ![Arun](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/1.jpg)
