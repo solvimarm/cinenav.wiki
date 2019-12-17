@@ -15,6 +15,16 @@ CineNav is built as a progressive web app so it works on all platforms.
 [https://test-cinenav.web.app/login](https://test-cinenav.web.app/login)
 
 ## Deliverables
+### Presentations
+* [Deliverable 1 Presentation](https://drive.google.com/open?id=1Y2uWYloVG94-T8ke39u8hx7Jj1j0zwSw)
+* [Deliverable 2 Presentation](https://drive.google.com/open?id=1hPs1mk0uy6yV1UNYRSzTj_IMuMkG9cr9)
+* [Deliverable 3 Presentation](https://drive.google.com/open?id=1cUNFSmpsdTFsmnULGhLtSxM2gYvOHQVn)
+* [Deliverable 4 Presentation](https://drive.google.com/open?id=1DyIcmMxcM-6AFCzuEteSdW0bwXB92ekG)
+
+### Video Presentations
+* [Deliverable 1 Video](https://drive.google.com/file/d/197kI0wDtp7nLjDRyM4QsGouxGHR_Wno3/view)
+* [Deliverable 2 Video](https://drive.google.com/open?id=1tElssI8j0W_CRDV28jswEuqyN74k6wV6)
+* [Deliverable 3 Video](https://drive.google.com/open?id=1kKFHfyIyf6_Y8ig7smjVwXrqc-yVNv7N)
 * [Deliverable 4 Video](https://drive.google.com/open?id=1uVa1ieVUN-mAffaKtjDocUJnXHqKFm0Q)
 
 ## Code
