@@ -11,9 +11,11 @@ CineNav the right way to choose a movie.
 
 ## Deliverable 4
 
+<!-- blank line -->
 <figure class="video_container">
 <iframe src="https://drive.google.com/file/d/1uVa1ieVUN-mAffaKtjDocUJnXHqKFm0Q/preview" width="640" height="480"></iframe>
 </figure>
+<!-- blank line -->
 
 ## Our Team
 ![Arun](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/1.jpg)
