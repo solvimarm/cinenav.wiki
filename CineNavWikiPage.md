@@ -9,6 +9,9 @@ As you keep using the application your choices are learned and the application c
 
 CineNav the right way to choose a movie.
 
+## Link to the project
+[https://test-cinenav.web.app/login](https://test-cinenav.web.app/login)
+
 ## Deliverables
 * [Deliverable 4 Video](https://drive.google.com/open?id=1uVa1ieVUN-mAffaKtjDocUJnXHqKFm0Q)
 
@@ -16,19 +19,19 @@ CineNav the right way to choose a movie.
 
 ## Our Team
 ![Arun](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/1.jpg)
-Arun Mathew
+Arun Mathew : am25800n@pace.edu
 
 ![Chris](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/2.jpg)
-Chris Walsh
+Chris Walsh : cw95250n@pace.edu
 
 ![James](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/3.jpg)
-James Crotty
+James Crotty : jc12846n@pace.edu
 
 ![Young](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/4.png)
-Youngkwang Oh
+Youngkwang Oh : youngkwang.oh@pace.edu
 
 ![Solvi](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/5.jpg)
-Solvi Mar Magnusson
+Solvi Mar Magnusson : sm65664n@pace.edu
 
 ## Communications
   * Slack
