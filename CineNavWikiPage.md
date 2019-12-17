@@ -29,3 +29,14 @@ Youngkwang Oh
 
 ![Solvi](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/5.jpg)
 Solvi Mar Magnusson
+
+## Communications
+  * Slack
+  * In-Class Meetings
+## Tools
+  * Google Docs, Sheets
+  * Visual Studio Code
+  * Git/Github
+  * Firebase
+  * React
+  * Material UI
