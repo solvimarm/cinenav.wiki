@@ -9,6 +9,8 @@ As you keep using the application your choices are learned and the application c
 
 CineNav the right way to choose a movie.
 
+CineNav is built as a progressive web app so it works on all platforms.
+
 ## Link to the project
 [https://test-cinenav.web.app/login](https://test-cinenav.web.app/login)
 
