@@ -30,6 +30,9 @@ CineNav is built as a progressive web app so it works on all platforms.
 ## Code
 https://github.com/yo62982n/cinenav_react
 
+## User Manual
+[CineNav User Manual](https://drive.google.com/open?id=1yc0Z3ZpQQb1-duR-q_fGsQB2qpQBuwHF)
+
 ## Our Team
 ![Arun](https://github.com/solvimarm/agency-jekyll-theme/blob/gh-pages/img/team/1.jpg)
 Arun Mathew : am25800n@pace.edu
